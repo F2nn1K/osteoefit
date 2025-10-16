@@ -1,0 +1,21 @@
+# Configurações com credenciais sensíveis
+config.php
+
+# Vídeos (muito grandes para GitHub)
+videos/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporários
+*.tmp
+*.bak
+
